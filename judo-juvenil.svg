@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-labelledby="title desc">
+  <title id="title">Entrenamiento juvenil de judo</title>
+  <desc id="desc">Dos jóvenes ejecutan una técnica de judo sobre el tatami.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#cbd9e7"/><stop offset="1" stop-color="#edf3f7"/></linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <rect y="370" width="800" height="130" fill="#c9a970"/>
+  <g opacity=".28" stroke="#65788a" stroke-width="4"><path d="M0 420h800M130 370l-60 130M400 370v130M670 370l60 130"/></g>
+  <g transform="translate(110 95)">
+    <circle cx="155" cy="58" r="54" fill="#8a5a42"/>
+    <path d="M101 52q54-74 108 0v24H101z" fill="#172033"/>
+    <path d="M88 116q67-42 134 0l76 260H12z" fill="#f8fafc" stroke="#ccd6df" stroke-width="8"/>
+    <path d="M120 116l35 68 35-68" fill="#f59e0b"/>
+    <path d="M68 150l-100 175M244 150l100 175" fill="none" stroke="#f8fafc" stroke-width="46" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(470 150) rotate(12)">
+    <circle cx="110" cy="55" r="52" fill="#d1a17e"/>
+    <path d="M58 48q52-70 104 0v24H58z" fill="#a9b4c2"/>
+    <path d="M45 110q65-38 130 0l68 230H-20z" fill="#f8fafc" stroke="#ccd6df" stroke-width="8"/>
+    <path d="M78 110l32 62 32-62" fill="#0a192f"/>
+  </g>
+</svg>
